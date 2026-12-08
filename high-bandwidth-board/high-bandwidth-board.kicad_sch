@@ -1,0 +1,21 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "73dd64f7-61c5-4685-8239-b844f3b25995")
+	(paper "A4")
+	(title_block
+		(title "High Bandwidth Board")
+		(date "2026-12-08")
+		(rev "0")
+		(company "Avionics @ Carnegie Mellon Rocket Command")
+		(comment 1 "Designed by Avionics @ CMRC")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

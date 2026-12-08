@@ -1,0 +1,21 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "eaf94faf-af31-425f-858b-d402adbb6fb2")
+	(paper "A4")
+	(title_block
+		(title "Low Bandwidth Board")
+		(date "2026-12-08")
+		(rev "0")
+		(company "Avionics @ Carnegie Mellon Rocket Command")
+		(comment 1 "Designed by Avionics @ CMRC")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
