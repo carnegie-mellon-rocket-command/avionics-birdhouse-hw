@@ -519,7 +519,12 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Default",
+        "pattern": "/MCU/TDI"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -899,17 +904,63 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "pelican.kicad_sch",
-        "name": "pelican",
+        "filename": "low-bandwidth-board.kicad_sch",
+        "name": "low-bandwidth-board",
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
+      },
+      {
+        "filename": "mcu-io.kicad_sch",
+        "name": "MCU-io",
+        "uuid": "c73999e8-5957-41d8-aa07-6a8b2f242ba6"
+      },
+      {
+        "filename": "mcu.kicad_sch",
+        "name": "MCU",
+        "uuid": "fe083666-0602-4dc1-89b3-c1f7335b2f2d"
+      },
+      {
+        "filename": "mcu-power.kicad_sch",
+        "name": "MCU-power",
+        "uuid": "59364ab2-294b-4aeb-8965-0b5490f9acdd"
+      },
+      {
+        "filename": "rf.kicad_sch",
+        "name": "RF",
+        "uuid": "62fae8d0-95fd-43cd-8f5a-5df67bfa19a2"
+      },
+      {
+        "filename": "power.kicad_sch",
+        "name": "Power",
+        "uuid": "3345d729-cd7b-49b8-9a0a-0786bdb31b45"
       }
     ],
+    "used_designators": "U101-102,U201,U401,#PWR401-422,C401-412,SW401-402,J401-403,R401-407,Y401,TP401-402",
     "variants": []
   },
   "sheets": [
     [
-      "eaf94faf-af31-425f-858b-d402adbb6fb2",
+      "03ccc822-2fac-4029-af97-539e9460fe35",
       "low-bandwidth-board"
+    ],
+    [
+      "59364ab2-294b-4aeb-8965-0b5490f9acdd",
+      "MCU-power"
+    ],
+    [
+      "c73999e8-5957-41d8-aa07-6a8b2f242ba6",
+      "MCU-io"
+    ],
+    [
+      "fe083666-0602-4dc1-89b3-c1f7335b2f2d",
+      "MCU"
+    ],
+    [
+      "62fae8d0-95fd-43cd-8f5a-5df67bfa19a2",
+      "RF"
+    ],
+    [
+      "3345d729-cd7b-49b8-9a0a-0786bdb31b45",
+      "Power"
     ]
   ],
   "text_variables": {},
