@@ -691,7 +691,7 @@
           "group_by": false,
           "label": "MPN",
           "name": "MPN",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -788,6 +788,60 @@
           "label": "Sim.Pins",
           "name": "Sim.Pins",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PACKAGE",
+          "name": "PACKAGE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -795,7 +849,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "MPN"
     },
     "bus_aliases": {
       "CAM": [
@@ -929,7 +983,7 @@
         "uuid": "3345d729-cd7b-49b8-9a0a-0786bdb31b45"
       }
     ],
-    "used_designators": "U101-102,U201,U401,U701,#PWR201-231,#PWR301-317,#PWR401-433,#PWR701-730,C201-220,C301-304,C401-413,C701-710,SW201-202,SW301-304,SW401-402,SW701-702,J201-202,J301-302,J401-403,J701-702,R201-212,R301-306,R401-412,R701-709,Y201,Y301,Y401-402,Y701,TP201-222,TP401-422,D201-208,D301-305,D401-408,D701-705",
+    "used_designators": "U101-102,U201,U401,U701,#PWR201-231,#PWR301-317,#PWR401-433,#PWR701-730,C201-220,C301-304,C401-413,C701-710,SW201-202,SW301-304,SW401-402,SW701-702,J201-202,J301-302,J401-403,J701-702,R201-212,R301-306,R401-412,R701-709,Y201,Y301,Y401-402,Y701,TP201-222,TP401-422,D201-208,D301-305,D401-408,D701-705,NT201,NT401",
     "variants": []
   },
   "sheets": [
