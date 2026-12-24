@@ -1,3 +1,6 @@
 (sym_lib_table
 	(version 7)
+	(lib (name "ESD321DPYR") (type "KiCad") (uri "C:/Users/julie/Downloads/LIB_ESD321DPYR/ESD321DPYR/KiCad/ESD321DPYR.kicad_sym") (options "") (descr ""))
+	(lib (name "ESD441DPLR") (type "KiCad") (uri "C:/Users/julie/Downloads/LIB_ESD441DPLR/ESD441DPLR/KiCad/ESD441DPLR.kicad_sym") (options "") (descr ""))
+	(lib (name "ECS-80-10-30B-CWN-TR") (type "KiCad") (uri "C:/Users/julie/Downloads/ECS_80_10_30B_CWN_TR/ECS-80-10-30B-CWN-TR.kicad_sym") (options "") (descr ""))
 )
