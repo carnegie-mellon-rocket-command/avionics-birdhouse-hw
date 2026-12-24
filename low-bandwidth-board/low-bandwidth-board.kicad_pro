@@ -909,18 +909,13 @@
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
       },
       {
-        "filename": "mcu-io.kicad_sch",
-        "name": "MCU-io",
-        "uuid": "c73999e8-5957-41d8-aa07-6a8b2f242ba6"
-      },
-      {
         "filename": "mcu.kicad_sch",
         "name": "MCU",
         "uuid": "fe083666-0602-4dc1-89b3-c1f7335b2f2d"
       },
       {
         "filename": "mcu-power.kicad_sch",
-        "name": "MCU-power",
+        "name": "MCU-ref",
         "uuid": "59364ab2-294b-4aeb-8965-0b5490f9acdd"
       },
       {
@@ -934,7 +929,7 @@
         "uuid": "3345d729-cd7b-49b8-9a0a-0786bdb31b45"
       }
     ],
-    "used_designators": "U101-102,U201,U401,#PWR401-433,C401-412,SW401-402,J401-403,R401-410,Y401-402,TP401-402,D401-405",
+    "used_designators": "U101-102,U201,U401,U701,#PWR201-231,#PWR301-317,#PWR401-433,#PWR701-730,C201-220,C301-304,C401-413,C701-710,SW201-202,SW301-304,SW401-402,SW701-702,J201-202,J301-302,J401-403,J701-702,R201-212,R301-306,R401-412,R701-709,Y201,Y301,Y401-402,Y701,TP201-222,TP401-422,D201-208,D301-305,D401-408,D701-705",
     "variants": []
   },
   "sheets": [
@@ -944,11 +939,7 @@
     ],
     [
       "59364ab2-294b-4aeb-8965-0b5490f9acdd",
-      "MCU-power"
-    ],
-    [
-      "c73999e8-5957-41d8-aa07-6a8b2f242ba6",
-      "MCU-io"
+      "MCU-ref"
     ],
     [
       "fe083666-0602-4dc1-89b3-c1f7335b2f2d",
