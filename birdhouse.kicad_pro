@@ -899,16 +899,17 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "pelican.kicad_sch",
-        "name": "pelican",
+        "filename": "birdhouse.kicad_sch",
+        "name": "birdhouse",
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
       }
     ],
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
-      "d396a06e-8658-47a9-a3a0-1988f06d77c2",
+      "03ccc822-2fac-4029-af97-539e9460fe35",
       "birdhouse"
     ]
   ],
