@@ -12,6 +12,144 @@
 		(comment 1 "Designed by Avionics @ CMRC")
 	)
 	(lib_symbols)
+	(sheet
+		(at 27.94 40.64)
+		(size 34.29 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "af54d441-f792-4624-9143-aac1ce92b5e2")
+		(property "Sheetname" "RF_Concentrator"
+			(at 27.94 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/rf-concentrator.kicad_sch"
+			(at 27.94 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "low-bandwidth-board"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.165 42.545)
+		(size 66.675 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e0e93eee-52fa-457a-b3fd-dbabc6dc64ce")
+		(property "Sheetname" "RF_433"
+			(at 177.165 41.8334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/rf_433.kicad_sch"
+			(at 177.165 79.9596 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "low-bandwidth-board"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 85.09 43.18)
+		(size 59.69 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f1e41948-5b62-42ea-a265-f424f74da851")
+		(property "Sheetname" "RF_915"
+			(at 85.09 42.4684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/rf_915.kicad_sch"
+			(at 85.09 80.5946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "low-bandwidth-board"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35"
+					(page "3")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

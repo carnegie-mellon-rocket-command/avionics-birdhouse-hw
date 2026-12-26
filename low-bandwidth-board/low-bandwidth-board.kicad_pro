@@ -899,17 +899,30 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "pelican.kicad_sch",
-        "name": "pelican",
+        "filename": "low-bandwidth-board.kicad_sch",
+        "name": "low-bandwidth-board",
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
       }
     ],
+    "used_designators": "J301,J401,L301-306,L401-405,D301,D401,C201-205,C301-313,C401-413,R201-204,R301-310,R401-411,SAW401,FB201,FB301,FB401,#PWR201-214,#PWR301-321,#PWR401-425,U201-202,U301-303,U401-404",
     "variants": []
   },
   "sheets": [
     [
-      "eaf94faf-af31-425f-858b-d402adbb6fb2",
+      "03ccc822-2fac-4029-af97-539e9460fe35",
       "low-bandwidth-board"
+    ],
+    [
+      "af54d441-f792-4624-9143-aac1ce92b5e2",
+      "RF_Concentrator"
+    ],
+    [
+      "f1e41948-5b62-42ea-a265-f424f74da851",
+      "RF_915"
+    ],
+    [
+      "e0e93eee-52fa-457a-b3fd-dbabc6dc64ce",
+      "RF_433"
     ]
   ],
   "text_variables": {},
